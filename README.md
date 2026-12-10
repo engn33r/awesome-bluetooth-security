@@ -183,6 +183,7 @@ Submit a PR if something is missing!
 - BT Audit [Link](https://trifinite.org/trifinite_stuff_btaudit.html)
 - redfang [Gitlab](https://gitlab.com/kalilinux/packages/redfang)
 - bleah (deprecated, replaced by Bettercap) [Github](https://github.com/evilsocket/bleah)
+- BLEAudit [Github](https://github.com/BegdeBekir/PentestToolkit/tree/main/tools/BLEAudit)
 
 ### Exploit Tools
 
